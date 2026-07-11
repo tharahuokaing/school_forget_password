@@ -1,0 +1,35 @@
+/* Import Google Fonts for high-quality Khmer and English typography */
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Inter:wght@100..900&display=swap');
+
+/* Apply modern typography globally */
+body {
+    font-family: 'Kantumruy Pro', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom smooth input field transitions */
+input, button, a {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Ensure Khmer text has comfortable line heights for form labels and alerts */
+h1, h2, label, p, div[role="alert"] {
+    line-height: 1.6;
+}
+
+/* Optional: Elegant fade-in animation for the card load state */
+main {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
